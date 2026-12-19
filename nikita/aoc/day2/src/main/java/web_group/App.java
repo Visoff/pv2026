@@ -8,7 +8,7 @@ public class App {
     private static final String PATTERN = "roygbv";
 
     public static void main(String[] args) throws IOException {
-        String input = readInput("C:\\Users\\Skynet 2\\Downloads\\pv2026-main\\nikita\\aoc\\blank\\src\\main\\java\\web_group\\input.txt");
+        String input = readInput("C:\\Users\\Skynet 2\\Downloads\\pv2026-main\\tasks\\aoc\\blank\\src\\main\\java\\web_group\\input.txt");
         System.out.println(solve1(input));
         System.out.println(solve2(input));
     }
